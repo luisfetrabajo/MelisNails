@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-white: #F8F7F5;
+  --color-gold: #C9A34A;
+  --color-gold-light: #E6D3A3;
+  --color-nude: #EEDFD6;
+  --color-gray: #7A7A7A;
+  --color-dark: #1E1E1E;
+  --color-gold-gradient: linear-gradient(135deg, #C9A34A 0%, #E6D3A3 100%);
+  --color-glass: rgba(255, 255, 255, 0.15);
+  --color-glass-border: rgba(201, 163, 74, 0.3);
+
+  --ion-color-primary: #C9A34A;
+  --ion-color-primary-rgb: 201, 163, 74;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #b08e3a;
+  --ion-color-primary-tint: #d4b36a;
+
+  --ion-color-secondary: #EEDFD6;
+  --ion-color-secondary-rgb: 238, 223, 214;
+  --ion-color-secondary-contrast: #1E1E1E;
+  --ion-color-secondary-shade: #d4c4b8;
+  --ion-color-secondary-tint: #f3e8df;
+
+  --ion-color-tertiary: #E6D3A3;
+  --ion-color-tertiary-rgb: 230, 211, 163;
+  --ion-color-tertiary-contrast: #1E1E1E;
+  --ion-color-tertiary-shade: #ccb98d;
+  --ion-color-tertiary-tint: #ebd9b2;
+
+  --ion-color-success: #2dd36f;
+  --ion-color-warning: #ffc409;
+  --ion-color-danger: #eb445a;
+  --ion-color-medium: #92949c;
+  --ion-color-light: #f4f5f8;
+
+  --ion-background-color: var(--color-white);
+  --ion-background-color-rgb: 248, 247, 245;
+
+  --ion-text-color: var(--color-dark);
+  --ion-text-color-rgb: 30, 30, 30;
+
+  --ion-border-color: #e0e0e0;
+
+  --ion-toolbar-background: var(--color-white);
+  --ion-toolbar-color: var(--color-dark);
+
+  --ion-font-family: 'Poppins', sans-serif;
+
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-dark);
+  background-color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+/* Ionic overrides */
+ion-content {
+  --background: var(--color-white);
+}
+
+ion-toolbar {
+  --background: transparent;
+  --color: var(--color-dark);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-white);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-light);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}

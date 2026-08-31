@@ -1,0 +1,7 @@
+{
+  "name": "melia-nails-react",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
